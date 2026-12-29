@@ -614,7 +614,7 @@ export default function Journey() {
               <h2>&#8377;3,50,000, split three ways.</h2>
               <p className="lead">
                 Winner &#8377;1,50,000. First runner-up &#8377;1,20,000. Second runner-up &#8377;80,000.
-                Certificates for every finalist, released within 30 days of the event.
+                A National Hackathon Grand Finalist certificate for every Round 2 team.
               </p>
               <div className="readout"><b>&#8377;1,50,000</b><span>winner&rsquo;s share</span></div>
             </div>
